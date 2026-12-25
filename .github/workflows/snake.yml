@@ -6,6 +6,7 @@ on:
       - master
   schedule:
     - cron: "17 2 * * *"
+    - cron: "15 13 * * *"
   workflow_dispatch:
 
 permissions:
