@@ -26,4 +26,8 @@ I build desktop & web apps, clean UIs, and fast native tools.
 
 `Electron` · `TypeScript` · `Vue` · `Vite` · `CSS` · `Node.js` · `Rust` · `Docker` · `Linux`
 
+### Recently exploring
+
+`Zig` · `MLX` · `Metal` · `LLM Inference`
+
 <p align="center"><sub>Build useful things. Keep it clean and reliable.</sub></p>
