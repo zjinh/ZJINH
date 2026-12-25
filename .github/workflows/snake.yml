@@ -1,0 +1,63 @@
+name: Generate contribution snake
+
+on:
+  push:
+    branches:
+      - master
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+env:
+  # 1 keeps every contribution bite while leaving the generated loop duration unchanged.
+  SNAKE_BITE_INTERVAL: "1"
+  # Keep the full loop at 37.7 seconds.
+  SNAKE_LOOP_DURATION_MS: "37700"
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out profile source
+        uses: actions/checkout@v4
+
+      - name: Generate light and dark snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#2563eb&color_dots=#e8eef5,#bae6fd,#60a5fa,#2563eb,#1e3a8a&color_dot_border=transparent
+            dist/snake-dark.svg?palette=github-dark&color_snake=#60a5fa&color_dots=#1e2430,#172554,#1d4ed8,#3b82f6,#93c5fd&color_dot_border=transparent
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Verify snake animation processing
+        run: node --test scripts/snake-animation.test.mjs
+
+      - name: Shorten detours and configure contribution animation
+        run: >-
+          node scripts/limit-snake-bites.mjs
+          "$SNAKE_BITE_INTERVAL"
+          "$SNAKE_LOOP_DURATION_MS"
+          dist/snake.svg
+          dist/snake-dark.svg
+
+      - name: Publish snake assets
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          build_dir: dist
+          target_branch: output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

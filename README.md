@@ -1,23 +1,33 @@
-### Hi 👋
-|  博客  | CloudDisk  |CloudMusic | CloudWeb | CloudWeather
-|  ----  | ---------- | ---------| ------ |------------- |
-| [点我直达](https://blog.zjinh.cn/) | [点我直达](https://disk.zjinh.cn)|[点我直达](https://works.zjinh.cn/CloudMusic)| [点我直达](https://cloud.zjinh.cn)| [点我直达](https://weather.zjinh.cn/)|
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Hi, I'm zjinh — Building practical software and web experiences" src="./assets/hero-light.svg" width="100%">
+</picture>
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=zjinh&show_icons=true&count_private=true&include_all_commits=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zjinh&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=zjinh&repo=CloudDisk)](https://github.com/anuraghazra/github-readme-stats)
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=zjinh&repo=CloudMusic)](https://github.com/anuraghazra/github-readme-stats)
-<!--
-**zjinh/ZJINH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p><br></p>
 
-Here are some ideas to get you started:
+I build desktop & web apps, clean UIs, and fast native tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects & Links
+
+[Blog](https://blog.zjinh.cn/) · [CloudDisk](https://disk.zjinh.cn) · [CloudMusic](https://works.zjinh.cn/CloudMusic) · [CloudWeb](https://cloud.zjinh.cn) · [CloudWeather](https://weather.zjinh.cn/)
+
+### Things I optimize for
+
+- Clean interfaces and responsive user experiences.
+- Practical tools that solve everyday problems reliably.
+- Simple architecture that stays easy to evolve.
+
+### Commit history, with a snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zjinh/ZJINH/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zjinh/ZJINH/output/snake.svg">
+  <img alt="zjinh's contribution graph with an animated snake" src="https://raw.githubusercontent.com/zjinh/ZJINH/output/snake.svg" width="100%">
+</picture>
+
+### Usually within reach
+
+`Electron` · `TypeScript` · `Vue` · `Vite` · `CSS` · `Node.js` · `Rust` · `Docker` · `Linux`
+
+<p align="center"><sub>Build useful things. Keep it clean and reliable.</sub></p>
