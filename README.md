@@ -24,7 +24,7 @@ I build desktop & web apps, clean UIs, and fast native tools.
 
 ### Usually within reach
 
-`Electron` · `TypeScript` · `Vue` · `Vite` · `CSS` · `Node.js` · `Rust` · `Docker` · `Linux`
+`Electron` · `TypeScript` · `Vue` · `Vite` · `CSS` · `Node.js` · `Rust` · `Swift` · `Docker` · `Linux`
 
 ### Recently exploring
 
