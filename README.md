@@ -8,10 +8,6 @@
 
 I build desktop & web apps, clean UIs, and fast native tools.
 
-### Projects & Links
-
-[Blog](https://blog.zjinh.cn/) · [CloudDisk](https://disk.zjinh.cn) · [CloudMusic](https://works.zjinh.cn/CloudMusic) · [CloudWeb](https://cloud.zjinh.cn) · [CloudWeather](https://weather.zjinh.cn/)
-
 ### Things I optimize for
 
 - Clean interfaces and responsive user experiences.
